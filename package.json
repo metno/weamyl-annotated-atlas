@@ -52,7 +52,7 @@
     "@mui/icons-material": "^9.0.1",
     "@mui/material": "^9.0.1",
     "@mui/x-date-pickers": "^9.3.0",
-    "axios": "^1.4.0",
+    "axios": "^1.22.0",
     "date-fns": "^4.3.0",
     "dayjs": "^1.11.8",
     "fast-xml-parser": "^5.8.0",
